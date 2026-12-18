@@ -1,0 +1,114 @@
+html {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+body > header {
+  background-color: #36486b;
+  margin : 0;
+  display: flex;
+  color: #f1e3dd;
+}
+/* Informations  */ 
+header section {
+  flex-grow: 3;
+  margin: 20px 0 10px 0;
+}
+header section h1 {
+  display: inline;
+  padding: 3px 20px 3px 50px;
+  color: black;
+  background-color: cornflowerblue;
+  font-size: xx-large;
+}
+/* intro header */
+header section > :nth-child(n+2) {
+  margin-left: 50px;
+  margin-right: 0;
+}
+/* intro 3 lignes */
+header section p {
+  font-size: large;
+  margin-top: 23px;
+}
+/* Lien certification*/
+header p a {
+  color: #cfe0e8;
+}
+
+header section h2 {
+  font-size: x-large;
+  margin-top: 5px;
+}
+header aside {
+  flex-grow: 1;
+  margin: 20px 50px 0 0;
+}
+header aside > img {
+  max-width: 100px;
+  max-height: 100px;
+  margin: 0 auto;
+  margin-bottom: 10px;
+}
+header aside > * {
+  display: block;
+}
+header .button {
+  display: block flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #deeaee;
+  font-size: medium;
+  font-weight: bolder;
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+  border-radius: 3px;
+  padding: 1px 0 1px 8px;
+  transition: background-color 0.2s ease;
+  margin-bottom: 10px;
+}
+header .button:hover {
+  background-color: whitesmoke;
+}
+
+/* Contenu du portfolio */
+main {
+  background-color: whitesmoke;
+  /* Sans `flow-root`, les marges exterieures peuvent décaler `main` plutot */
+  /* que l'élément lui-meme en relation de `main` */
+  display: flow-root;
+  padding-bottom: 50px; /* Espacement avant le footer */
+}
+
+main > section > h2 {
+  display: inline-block;
+  font-size: x-large;
+  padding-left: 50px;
+  padding-right: 20px;
+  background-color: #cfe0e8;
+}
+
+.simpleicon {
+  height: 1em;
+  width: auto;
+  vertical-align: middle;
+}
+
+
+
+/*---Footer---*/
+footer {
+  display: flex;
+  background-color: #36486b;
+  height: 100px;
+  color: #cfe0e8;
+  font-family: "Helvetica Neue", Helvetica, sans-serif;
+  font-size: small;
+  justify-content: center;
+  align-items: center;
+}

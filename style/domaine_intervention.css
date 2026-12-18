@@ -1,0 +1,32 @@
+.cards-container{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.cards-container > * {
+  border-radius: 10px;
+  border-style: solid;
+  background-color: #f0efef;
+  border-color: #bccad6;
+  width: 200px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cards-container > * > h3 {
+  color: #36486b;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+
+.cards-container > * > p {
+  flex-grow: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+

@@ -1,0 +1,124 @@
+.project-row {
+  margin: 0 10px 0 10px;
+  display: flex;
+  gap: 15px;
+}
+
+#projects article {
+  border: 2px solid #bccad6;
+  border-radius: 2px;
+  background-color: #f0efef;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  font-size: medium;
+  margin-bottom: 15px;
+}
+.content-row {
+  display: flex;
+}
+.primary-project h3 {
+  font-size: x-large;
+  margin: 10px 0;
+}
+#projects article aside {
+  margin: 0;
+}
+
+#projects .project aside img {
+  width: 100px;
+  height: 100px;
+}
+/* projets secondaires n'ont que la mopitié de la place horizontale, donc image moins grande */
+#projects .secondary-project aside img {
+  width: 80px;
+  height: 100px;
+}
+
+#projects article section {
+  flex-grow: 1;
+}
+.project section p {
+  margin-bottom: 4px;
+}
+
+.project header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.project header .badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  vertical-align: middle;
+  gap: 2px;
+  background-color: #deeaee;
+  padding: 2px;
+  border: 1px solid lightgray;
+  border-radius: 2px;
+  font-size: smaller;
+}
+
+.badge img {
+  height: 1em;
+}
+
+.dropdown-button {
+  user-select: none; /* Empeche la sélection de texte interieur lors du clic */
+  padding: 3px;
+  border-radius: 3px;
+  direction: rtl;
+  text-align: left;
+  background: #cfe0e8;
+}
+
+#dropdown1-expansion, #dropdown2-expansion, #dropdown3-expansion {
+  display: none;
+}
+
+#dropdown1:checked ~ #dropdown1-expansion {
+  display: block;
+}
+
+#dropdown2:checked ~ #dropdown2-expansion {
+  display: block;
+}
+
+#dropdown3:checked ~ #dropdown3-expansion {
+  display: block;
+}
+
+section label {
+  display: inline;
+  margin-right: 15px;
+}
+/*git repo buttons*/
+.project label + a {
+  user-select: none;
+  color: black;
+  padding: 3px;
+  border-radius: 3px;
+  direction: rtl;
+  text-align: left;
+  background: #d9d8d8;
+}
+
+.simpleicon {
+  height: 1em;
+  width: auto;
+  vertical-align: middle;
+}
+
+.secondary-project > section > header > img {
+  width: 70px;
+  height: 70px;
+  object-fit: fill;
+}
+.secondary-project > section > p {
+  margin-left: 5px;
+}
